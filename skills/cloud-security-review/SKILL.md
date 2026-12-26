@@ -20,6 +20,7 @@ Six security domains, always checked in this order (aligned to CIS Foundations B
 
 ## Inputs
 Provider and input type (live config, policy JSON, Terraform/CloudFormation/Bicep, Kubernetes manifest), environment, data sensitivity. If missing, state assumptions and continue.
+If context.md exists, read it first and list what you used under Assumptions.
 
 ## Method
 1. Identify provider, input type and environment.
