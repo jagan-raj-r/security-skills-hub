@@ -17,6 +17,7 @@ Classification and Jira fields, in this order:
 
 ## Inputs
 Findings in any format. Missing items: write "TBD" and list under Needs input; do not ask first.
+If context.md exists, read it first and list what you used under Assumptions.
 
 ## Method
 1. Normalize each input into the shared fields (ID, Title, Severity, Location, Evidence, Impact, Fix, Ref).

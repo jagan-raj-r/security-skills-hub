@@ -19,6 +19,7 @@ Source-to-sink tracing: follow untrusted input to a dangerous operation, then ch
 
 ## Inputs
 Code, diff or file paths. If language or framework is missing, infer it and state the assumption.
+If context.md exists, read it first and list what you used under Assumptions.
 
 ## Method
 1. Scope: list files in scope and entry points (routes, handlers, queues).

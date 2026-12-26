@@ -20,6 +20,7 @@ The control catalog of the ONE selected framework, walked domain by domain in ca
 - Framework and version, scope (systems, entities, data), audit type. If the framework is missing, ask once; if still unnamed, assume SOC 2 Security (CC1-CC9) and state it.
 - Current controls, policies, tools. If absent, mark affected rows Unknown.
 - Assume the latest version and state it.
+- If context.md exists, read it first and list what you used under Assumptions.
 
 ## Method
 1. Confirm framework, version and scope; state assumptions.

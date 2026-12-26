@@ -14,12 +14,17 @@ A collection of reusable Agent Skills (`SKILL.md`) designed to automate security
 
 | Skill | What it does |
 |---|---|
-| [web-pentest](./skills/web-pentest) | Web app and API pentest planning, test cases and reports |
+| [web-pentest](./skills/web-pentest) | Web app pentest planning, test cases and reports (OWASP Top 10, WSTG) |
 | [secure-code-review](./skills/secure-code-review) | Security code review with severity-rated findings and secure rewrites |
 | [security-jira-ticket](./skills/security-jira-ticket) | Turns findings into structured JIRA tickets |
 | [threat-modeling](./skills/threat-modeling) | STRIDE + DREAD threat models with diagrams and mitigations |
 | [compliance-assistant](./skills/compliance-assistant) | Control mapping and gap analysis for SOC 2, ISO 27001, PCI-DSS, HIPAA, GDPR |
-| [cloud-security-review](./skills/cloud-security-review) | AWS/Azure/GCP misconfigurations, IAM review, IaC security |
+| [cloud-security-review](./skills/cloud-security-review) | AWS/Azure/GCP misconfigurations, IAM review, deployed config |
+| [api-pentest](./skills/api-pentest) | REST/GraphQL API assessment against OWASP API Top 10:2023 |
+| [mobile-pentest](./skills/mobile-pentest) | Android/iOS app assessment against OWASP MASVS and MASTG |
+| [iac-security-review](./skills/iac-security-review) | Pre-deploy review of Terraform, Kubernetes, Docker with corrected snippets |
+| [dependency-vuln-triage](./skills/dependency-vuln-triage) | Ranks scanner output using CVSS, KEV, EPSS and reachability |
+| [incident-response-report](./skills/incident-response-report) | Turns incident notes into a fact-checked post-incident report |
 
 Each skill folder contains a `SKILL.md` (the skill itself) and `references/usage-guide.md` (examples and tips).
 
@@ -47,14 +52,19 @@ The `SKILL.md` format is the same everywhere; only the directory name differs. T
 
 No skill tool? Paste the body of `SKILL.md` (below the frontmatter) into a custom instructions field, Gem or Claude Project.
 
+## Tip: Add Your Own Context
+
+Every skill works as is. For more accurate results, add a `context.md` next to your work and tell the AI to read it first. Useful content: what the system does, tech stack, environments, data sensitivity, existing controls, known accepted risks and the standards you follow.
+
 ---
 
 ## Known Limits
 
-- Each skill was tested end to end on one realistic scenario, and `secure-code-review` also on OWASP Juice Shop. A plain prompt finds the same vulnerabilities; what the skills add is a fixed report, scored and ordered findings, concrete fixes and a recheck step.
-- Only Claude models were used in testing. The skills follow the shared `SKILL.md` format, but ChatGPT and Gemini behaviour is untested.
-- Some reference IDs (WSTG test IDs, CIS benchmark versions, OWASP LLM Top 10 names, SOC 2 sub-criterion titles) are marked "unverified" inside the files. Check them against the source before relying on them.
-- Severity ratings are the model's judgement guided by a rubric. Review them before acting on them.
+- AI output varies from run to run. Run it twice on important work and compare.
+- Findings can be wrong, missed or rated too high or too low. Always verify them before acting.
+- Reference IDs and control names can be out of date or marked "unverified". Check them against the official source.
+- The AI only sees what you give it. Missing scope, code or configuration means missing findings.
+- Treat the output as a draft for a human security reviewer, not a final sign-off.
 - These skills support authorized security work only.
 
 ---

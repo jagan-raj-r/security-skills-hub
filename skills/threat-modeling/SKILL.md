@@ -17,6 +17,7 @@ Shostack's four questions, in order: what are we working on, what can go wrong, 
 
 ## Inputs
 System purpose, components, data, deployment, existing controls. If missing, state assumptions and proceed; with no system details, ask at most 6 questions and give a provisional model of at most 6 threats.
+If context.md exists, read it first and list what you used under Assumptions.
 
 ## Method
 1. Scope: in, out, assumptions, assets by sensitivity.
